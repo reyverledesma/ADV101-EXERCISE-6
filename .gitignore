@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+*.log
+__pycache__/
+.DS_Store
+*.pyc
+venv/
+*.env
